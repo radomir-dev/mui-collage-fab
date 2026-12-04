@@ -1,3 +1,10 @@
+# [0.19.0](https://github.com/radomir-dev/mui-collage-fab/compare/v0.18.0...v0.19.0) (2026-12-04)
+
+
+### Features
+
+* **demo:** link the npm package and add a copyable install command ([#114](https://github.com/radomir-dev/mui-collage-fab/issues/114)) ([4eb0b42](https://github.com/radomir-dev/mui-collage-fab/commit/4eb0b422c1d64f3c85379eb645b967fd63edfbc0))
+
 # [0.18.0](https://github.com/radomir-dev/mui-collage-fab/compare/v0.17.1...v0.18.0) (2026-11-26)
 
 
