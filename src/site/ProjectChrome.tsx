@@ -57,7 +57,7 @@ export function NpmLink() {
   );
 }
 
-export function AuthorBadge() {
+function AuthorBadge() {
   return (
     <Typography
       component="a"
@@ -72,7 +72,7 @@ export function AuthorBadge() {
   );
 }
 
-export function VersionBadge() {
+function VersionBadge() {
   return (
     <Typography
       component="a"
