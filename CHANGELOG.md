@@ -1,3 +1,10 @@
+# [0.20.0](https://github.com/radomir-dev/mui-collage-fab/compare/v0.19.0...v0.20.0) (2026-12-04)
+
+
+### Features
+
+* **demo:** show the peer dependency install command ([#116](https://github.com/radomir-dev/mui-collage-fab/issues/116)) ([66a5846](https://github.com/radomir-dev/mui-collage-fab/commit/66a584692d17a212a748a6aec5f999c676e5a1ac))
+
 # [0.19.0](https://github.com/radomir-dev/mui-collage-fab/compare/v0.18.0...v0.19.0) (2026-12-04)
 
 
