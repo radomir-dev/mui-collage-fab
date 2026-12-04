@@ -12,6 +12,7 @@ export default defineConfig(({ mode }) => ({
   plugins: [react(), apiDocs()],
   define: {
     __APP_VERSION__: JSON.stringify(pkg.version),
+    __PACKAGE_NAME__: JSON.stringify(pkg.name),
     __REPO_URL__: JSON.stringify(repoUrl),
   },
 }));

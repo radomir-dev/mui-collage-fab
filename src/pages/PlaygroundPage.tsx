@@ -5,7 +5,6 @@ import {
   Divider,
   Fab,
   Grid,
-  IconButton,
   MenuItem,
   Paper,
   Slider,
@@ -14,20 +13,9 @@ import {
   TextField,
   ToggleButton,
   ToggleButtonGroup,
-  Tooltip,
   Typography,
 } from '@mui/material';
-import {
-  Api,
-  BugReport,
-  Check,
-  Code,
-  ContentCopy,
-  Palette,
-  Settings,
-  Speed,
-  Terminal,
-} from '@mui/icons-material';
+import { Api, BugReport, Code, Palette, Settings, Speed, Terminal } from '@mui/icons-material';
 import {
   CollageFab,
   type CollageFabDirection,
@@ -35,6 +23,7 @@ import {
   type CollageFabTrigger,
   type CollageFabVariant,
 } from '../components/CollageFab';
+import { CopyButton } from '../site/CopyButton';
 
 type NamedSize = 'small' | 'medium' | 'large';
 
@@ -193,7 +182,6 @@ export function PlaygroundPage() {
   const [trigger, setTrigger] = React.useState<CollageFabTrigger>('hover');
   const [count, setCount] = React.useState(4);
   const [open, setOpen] = React.useState(false);
-  const [copied, setCopied] = React.useState(false);
 
   const sizePx = SIZE_PX[size];
   const radial = spread === 'radial';
@@ -258,16 +246,6 @@ export function PlaygroundPage() {
       count,
     ],
   );
-
-  const handleCopy = async () => {
-    try {
-      await navigator.clipboard.writeText(snippet);
-      setCopied(true);
-      window.setTimeout(() => setCopied(false), 1500);
-    } catch {
-      // Clipboard access can be denied; the snippet stays selectable by hand.
-    }
-  };
 
   const manual = trigger === 'manual';
 
@@ -419,15 +397,7 @@ export function PlaygroundPage() {
                 <Typography variant="subtitle2" fontWeight={700} color="grey.300">
                   JSX
                 </Typography>
-                <Tooltip title={copied ? 'Copied' : 'Copy'}>
-                  <IconButton size="small" onClick={() => void handleCopy()} aria-label="Copy JSX">
-                    {copied ? (
-                      <Check fontSize="small" color="success" />
-                    ) : (
-                      <ContentCopy fontSize="small" />
-                    )}
-                  </IconButton>
-                </Tooltip>
+                <CopyButton text={snippet} label="Copy JSX" />
               </Box>
               <Box tabIndex={0} component="pre" sx={codeBlockSx}>
                 <code>{snippet}</code>

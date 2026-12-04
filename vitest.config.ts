@@ -6,6 +6,7 @@ export default defineConfig({
   define: {
     __APP_VERSION__: JSON.stringify('0.0.0-test'),
     __REPO_URL__: JSON.stringify('https://github.com/radomir-dev/mui-collage-fab'),
+    __PACKAGE_NAME__: JSON.stringify('mui-collage-fab'),
   },
   test: {
     environment: 'jsdom',
