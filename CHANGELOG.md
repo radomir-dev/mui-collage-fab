@@ -1,3 +1,10 @@
+# [0.21.0](https://github.com/radomir-dev/mui-collage-fab/compare/v0.20.0...v0.21.0) (2026-12-04)
+
+
+### Features
+
+* **demo:** put the version marks in a footer and link the wordmark home ([#117](https://github.com/radomir-dev/mui-collage-fab/issues/117)) ([11c0708](https://github.com/radomir-dev/mui-collage-fab/commit/11c0708079f635fd7428c7a7529c93590df59b34))
+
 # [0.20.0](https://github.com/radomir-dev/mui-collage-fab/compare/v0.19.0...v0.20.0) (2026-12-04)
 
 
