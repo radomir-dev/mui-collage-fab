@@ -1,8 +1,9 @@
 import { GitHub as GitHubIcon } from '@mui/icons-material';
-import { IconButton, Typography } from '@mui/material';
+import { Button, IconButton, Typography } from '@mui/material';
 
 const AUTHOR_URL = 'https://radomir.dev/';
 const RELEASE_URL = `${__REPO_URL__}/releases/tag/v${__APP_VERSION__}`;
+const NPM_URL = `https://www.npmjs.com/package/${__PACKAGE_NAME__}`;
 
 const WATERMARK_SX = {
   position: 'fixed',
@@ -30,6 +31,31 @@ export function RepoLink() {
     >
       <GitHubIcon fontSize="small" />
     </IconButton>
+  );
+}
+
+export function NpmLink() {
+  return (
+    <Button
+      component="a"
+      href={NPM_URL}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label={`${__PACKAGE_NAME__} on npm`}
+      title="Package on npm"
+      color="inherit"
+      size="small"
+      sx={{
+        fontFamily: 'monospace',
+        fontWeight: 700,
+        textTransform: 'none',
+        minWidth: 0,
+        px: 1,
+        ml: 0.5,
+      }}
+    >
+      npm
+    </Button>
   );
 }
 

@@ -2,6 +2,7 @@ import * as React from 'react';
 import { Box, Container, Fab, Grid, Paper, Typography } from '@mui/material';
 import { Settings, BugReport, Speed, Code, Palette, Api, Terminal } from '@mui/icons-material';
 import { CollageFab, type CollageFabDirection } from '../components/CollageFab';
+import { InstallSnippet } from '../site/InstallSnippet';
 
 const MOCK_TOOLS = [
   { icon: <Settings />, color: '#1976d2', name: 'Settings' },
@@ -341,6 +342,8 @@ export function DemoPage() {
         <strong> mask position</strong> against the component&apos;s <strong>transform</strong>{' '}
         creates a flawless morphing unfold without bounds popping.
       </Typography>
+
+      <InstallSnippet />
 
       <Grid container spacing={4} justifyContent="center">
         {[1, 2, 3, 4, 5, 6].map((count) => (

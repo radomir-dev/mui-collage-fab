@@ -13,7 +13,7 @@ import { theme } from './theme';
 import { DemoPage } from './pages/DemoPage';
 import { ApiPage } from './pages/ApiPage';
 import { PlaygroundPage } from './pages/PlaygroundPage';
-import { AuthorBadge, RepoLink, VersionBadge } from './site/ProjectChrome';
+import { AuthorBadge, NpmLink, RepoLink, VersionBadge } from './site/ProjectChrome';
 
 const TAB_ROUTES = ['/', '/docs', '/playground'] as const;
 
@@ -53,6 +53,7 @@ export default function App() {
             <Tab label="Components API" />
             <Tab label="Playground" />
           </Tabs>
+          <NpmLink />
           <RepoLink />
         </Toolbar>
       </AppBar>
